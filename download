@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local database (created automatically when the app runs)
+data/
+*.db
+
+# Never upload passwords
+.streamlit/secrets.toml
